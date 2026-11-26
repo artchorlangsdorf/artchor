@@ -1,35 +1,30 @@
-## Webseite ArtChor Langsdorf
+# ArtChor Langsdorf – Webseite
 
-https://artchorlangsdorf.github.io/artchor/
+Schlichte, statische Webseite des ArtChor Langsdorf. Reines HTML/CSS, kein Build-Schritt, keine externen Abhängigkeiten, keine Cookies.
 
-### Markdown
+## Dateien
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Die komplette Seite: Willkommen, Termine, Über uns, Mitsingen, Kontakt |
+| `impressum.html` | Impressum & Datenschutz |
+| `style.css` | Gestaltung |
+| `img/` | Bilder (Logo, Chorfoto, Chorleiter, aktuelles Plakat) |
 
-```markdown
-Syntax highlighted code block
+## Pflege
 
-# Header 1
-## Header 2
-### Header 3
+**Termine** – in `index.html` die Liste `<ul class="dates">` bearbeiten. Jede Zeile hat ein `data-date="JJJJ-MM-TT"`; vergangene Termine werden automatisch ausgegraut.
 
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
+```html
+<li data-date="2027-05-29"><time>Sa. 29.05.</time><span class="t">19:00</span><span>Frühjahrskonzert, ev. Kirche Langsdorf</span></li>
 ```
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+**Nächstes Konzert / Plakat** – neues Plakat als `img/plakat.jpg` hochladen (am besten ca. 900 px breit) und im Block `<div class="next">` Titel, Datum und Text anpassen.
 
-### Jekyll Themes
+Kleine Änderungen lassen sich direkt auf github.com erledigen: Datei öffnen → Stift-Symbol → bearbeiten → „Commit changes“. Die Seite ist nach ca. 1 Minute aktualisiert.
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/kuczera/feuerwehr-langsdorf/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+## Veröffentlichung (GitHub Pages)
 
-### Support or Contact
+Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
 
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+Eigene Domain (z. B. `www.artchor.de`): unter Settings → Pages → Custom domain eintragen und beim Domain-Anbieter einen CNAME-Eintrag `www` → `kuczera.github.io` anlegen.
