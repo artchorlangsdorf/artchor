@@ -100,3 +100,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wr
   nav { gap: .9rem; }
   .box { padding: 1.5rem 1.25rem .8rem; margin-left: 1rem; margin-right: 1rem; }
 }
+
+/* Termine aus termine.txt */
+#dates h3.year { margin: 2rem 0 .3rem; font-size: 1.2rem; }
+#dates h3.year:first-child { margin-top: 0; }
+.next[hidden], .next a[hidden] { display: none; }
+.next.no-poster { grid-template-columns: 1fr; }

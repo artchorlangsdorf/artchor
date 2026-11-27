@@ -35,26 +35,20 @@
   </section>
 
   <section id="termine" class="wrap">
-    <h2>Termine 2026</h2>
+    <h2>Termine</h2>
 
-    <div class="next">
-      <a href="img/plakat.jpg"><img src="img/plakat.jpg" alt="Plakat Adventskonzert am 29. November 2026" width="900" height="1262"></a>
+    <!-- Wird automatisch aus termine.txt (nächstes "Konzert") und plakat.jpg gefüllt. -->
+    <div class="next" id="next" hidden>
+      <a href="plakat.jpg" id="next-poster-link"><img id="next-poster" alt="Plakat zum nächsten Konzert"></a>
       <div>
         <p class="kicker">Nächstes Konzert</p>
-        <h3>Adventskonzert</h3>
-        <p class="when">Sonntag, 29. November 2026 · 17:00 Uhr<br>Ev. Kirche Langsdorf</p>
-        <p>Stimmungsvolle Chormusik zum 1. Advent. Eintritt frei – Spenden erbeten.</p>
+        <h3 id="next-title"></h3>
+        <p class="when" id="next-when"></p>
       </div>
     </div>
 
-    <!-- Termine hier pflegen: data-date im Format JJJJ-MM-TT. Vergangene Termine werden automatisch ausgegraut. -->
-    <ul class="dates">
-      <li data-date="2026-01-25"><time>So. 25.01.</time><span class="t">13:00</span><span>Entpflichtung Hans-Peter Gies, ev. Kirche Langsdorf</span></li>
-      <li data-date="2026-04-19"><time>So. 19.04.</time><span class="t">10:00</span><span>Konfirmation, ev. Kirche Langsdorf</span></li>
-      <li data-date="2026-05-30"><time>Sa. 30.05.</time><span class="t">19:00</span><span>Frühjahrskonzert, ev. Kirche Langsdorf</span></li>
-      <li data-date="2026-11-29"><time>So. 29.11.</time><span class="t">17:00</span><span><strong>Adventskonzert</strong>, ev. Kirche Langsdorf</span></li>
-      <li data-date="2026-12-24"><time>Do. 24.12.</time><span class="t">23:00</span><span>Christmette, ev. Kirche Langsdorf</span></li>
-    </ul>
+    <!-- Die Termine stehen in termine.txt – bitte nur dort ändern. -->
+    <div id="dates"><noscript><p>Bitte JavaScript aktivieren, um die Termine zu sehen.</p></noscript></div>
   </section>
 
   <section id="ueber-uns" class="wrap">
@@ -107,12 +101,6 @@
   </div>
 </footer>
 
-<script>
-  // Vergangene Termine ausgrauen
-  var today = new Date().toISOString().slice(0, 10);
-  document.querySelectorAll('.dates li').forEach(function (li) {
-    if (li.dataset.date < today) li.classList.add('past');
-  });
-</script>
+<script src="termine.js"></script>
 </body>
 </html>

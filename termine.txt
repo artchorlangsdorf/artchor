@@ -1,0 +1,24 @@
+# ================================================================
+#  TERMINE DES ARTCHOR LANGSDORF
+# ================================================================
+#
+#  Eine Zeile pro Termin, die Teile durch | trennen:
+#
+#    Datum | Uhrzeit | Was und wo | Konzert
+#
+#  - Datum als 29.11.2026 (der Wochentag kommt automatisch dazu)
+#  - Uhrzeit darf auch leer bleiben
+#  - "Konzert" am Ende nur bei Konzerten schreiben: Das nächste
+#    Konzert wird dann oben auf der Seite neben dem Plakat gezeigt.
+#  - Reihenfolge ist egal, die Seite sortiert selbst.
+#  - Vergangene Termine werden automatisch grau und
+#    verschwinden im neuen Jahr von selbst.
+#  - Zeilen mit # am Anfang sind nur Notizen und werden nicht angezeigt.
+#
+# ================================================================
+
+25.01.2026 | 13:00 | Entpflichtung Hans-Peter Gies, ev. Kirche Langsdorf
+19.04.2026 | 10:00 | Konfirmation, ev. Kirche Langsdorf
+30.05.2026 | 19:00 | Frühjahrskonzert, ev. Kirche Langsdorf | Konzert
+29.11.2026 | 17:00 | Adventskonzert, ev. Kirche Langsdorf | Konzert
+24.12.2026 | 23:00 | Christmette, ev. Kirche Langsdorf
