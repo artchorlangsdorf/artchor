@@ -18,11 +18,12 @@
 # ================================================================
 
 14.01.2027 | 19:30 | 1. Probe Jubiläumskonzert, Gemeindehaus Langsdorf
-17.01.2027 | 10:00 | Gottesdienst, ev. Kirche Eberstadt
+17.01.2027 | 10:00 | Gottesdienst, ev. Kirche Eberstadt | Konzert
 21.01.2027 | 19:30 | 2. Probe Jubiläumskonzert, Gemeindehaus Langsdorf
 28.01.2027 | 19:30 | 3. Probe Jubiläumskonzert, ev. Kirche Langsdorf
-31.01.2027 | 15:00 | Jubiläumskonzert 50 Jahre Artchor, ev. Kirche Langsdorf | Generalprobe
+31.01.2027 | 15:00 | Generalprobe Jubiläumskonzert, ev. Kirche Langsdorf
 31.01.2027 | 17:00 | Jubiläumskonzert 50 Jahre Artchor, ev. Kirche Langsdorf | Konzert
+
 21.02.2027 | 10:00 | Gottesdienst, Ort folgt noch ...
 18.04.2027 | 10:00 | Gottesdienst, Ort folgt noch ...
 23.05.2027 | 10:00 | Gottesdienst, Ort folgt noch ...
